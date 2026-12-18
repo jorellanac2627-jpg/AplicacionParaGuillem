@@ -1,0 +1,6 @@
+{
+  "name": "BLUE RANK",
+  "description": "Registro personal de entretenimiento para valorar, reseñar y clasificar series, películas, anime, mangas, manhwas y videojuegos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
